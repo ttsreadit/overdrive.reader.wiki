@@ -1,6 +1,6 @@
 ## January 2018 (version 0.1)
 
-Welcome to the December release of 'OverDrive TTS Reader'. You will find quite a few great features, hope you will like them:
+Welcome to the January release of 'OverDrive TTS Reader'. You will find quite a few great features, hope you will like them:
 * ### [Quick and easy way to listen OverDrive books](#Quick_and_easy_way_to_listen_OverDrive_books)
 * ### [OverDrive Reader Popup window](#OverDrive_Reader_Popup_window)
 * ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
