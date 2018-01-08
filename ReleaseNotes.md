@@ -8,7 +8,7 @@ Welcome to the January release of 'OverDrive TTS Reader'. You will find quite a 
 ### <a name="Quick_and_easy_way_to_listen_OverDrive_books">Quick and easy way to listen OverDrive books</a>
 1. Open OverDrive Library (https://www.overdrive.com/account/libraries) in your Chrome browser
 1. Goto to your favorite library site, open your "Loans" page
-1. Find one of you loaned book, click on "Read now in browser"
+1. Find one of your loaned book, click on "Read now in browser"
 1. When your e-book is loaded, 'OverDrive TTS Reader' shows a tools box on the left side of page
 1. Hover your mouse over the icon, it will expand a tools box automatically
 1. Click on the 'Play' button to read your e-book
